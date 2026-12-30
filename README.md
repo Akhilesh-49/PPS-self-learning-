@@ -9,7 +9,7 @@ Name.         : Akhilesh Ambad
 
 Roll no.      : 49
 
-course name.  : programming through problem solving 
+Course Name.  : programming through problem solving 
 
 Branch.       : Data science (DS)
 
