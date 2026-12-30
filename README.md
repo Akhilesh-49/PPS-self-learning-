@@ -1,16 +1,22 @@
-# PPS-self-learning-
-PPS self-learning assignment 
-programming through problem solving -- self learning module
+💻 Programming Through Problem Solving - Self Learning Module
 
+Welcome to my repository for the Programming Through Problem Solving (PPS) coursework!
+This repository contains C programs covering file handling, AI-assisted debugging, and version control workflows.
 
-Student Details 
+👨‍🎓 Student Details
 
-Name.         : Akhilesh Ambad 
+- Student Name: Akhilesh Ambad
+- Roll Number: 49
+- Course Name: Programming Through Problem Solving (PPS)
+- Branch / Department: Data Science (DS)
+- Academic Year: 2026-2027
 
-Roll no.      : 49
+📁 Repository Structure
 
-Course Name.  : programming through problem solving 
+📁 Repository Structure
 
-Branch.       : Data science (DS)
+- "assignment1.c" - AI Coding Tutor & Error Debugging
 
-Academic year.: 2026-2027
+- "assignment2.c" - Basic File I/O (Write & Read)
+
+- "assignment3.c" - Multiple Student Records Handling via Loops
